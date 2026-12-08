@@ -83,9 +83,11 @@ The bot should answer all three correctly. Click **New chat** in the web app and
 | `\|` (pipe) | Sends the output of one step into the next |
 
 ## 7.Screenshots
-<img width="1920" height="1008" alt="Screenshot 2026-12-08 164433" src="https://github.com/user-attachments/assets/227741d1-8e5e-463c-9a41-4c3a70367785" />
+<img width="1920" height="894" alt="Screenshot 2026-12-08 164433" src="https://github.com/user-attachments/assets/6519011e-2e23-464f-a0dd-5a7ae6e2e57c" />
 
-<img width="1920" height="1008" alt="Screenshot 2026-12-08 164454" src="https://github.com/user-attachments/assets/0a8fe778-8b96-4054-ab4b-0505ac216780" />
+<img width="1920" height="894" alt="Screenshot 2026-12-08 164454" src="https://github.com/user-attachments/assets/e7fa30fb-2989-44fd-895e-c0bd92d7277f" />
+
+
 
 
 
