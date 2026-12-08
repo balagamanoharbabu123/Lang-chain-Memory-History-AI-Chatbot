@@ -82,26 +82,12 @@ The bot should answer all three correctly. Click **New chat** in the web app and
 | `session_id` | One id per conversation; keeps chats separate |
 | `\|` (pipe) | Sends the output of one step into the next |
 
-## 7. Common errors
-| Error | Fix |
-|---|---|
-| `GROQ_API_KEY not found` | Make sure the file is named `.env` (not `.env.txt`) and is in the project folder |
-| `ModuleNotFoundError` | Activate venv, then `pip install -r requirements.txt` |
-| `model_decommissioned` / model not found | Set `GROQ_MODEL` in `.env` to a current model from console.groq.com/docs/models |
-| `streamlit` not recognized | Activate venv first |
+## 7.Screenshots
+<img width="1920" height="1008" alt="Screenshot 2026-12-08 164433" src="https://github.com/user-attachments/assets/227741d1-8e5e-463c-9a41-4c3a70367785" />
 
-## 8. Interview questions
-**Why do chatbots need message history?** LLMs are stateless, so we resend earlier messages each time.
+<img width="1920" height="1008" alt="Screenshot 2026-12-08 164454" src="https://github.com/user-attachments/assets/0a8fe778-8b96-4054-ab4b-0505ac216780" />
 
-**What is `session_id` for?** It keeps each user's/chat's history separate.
 
-**Limitation of this project?** History is in RAM, so it is lost on restart, and very long chats can exceed the model's context limit.
 
-**How would you improve it?**
-- Save history in SQLite (`SQLChatMessageHistory`) so it survives restarts
-- Trim old messages with `trim_messages` to stay under the token limit
-- Let the user choose the system prompt (e.g. "act as a SQL tutor")
-- Deploy on Streamlit Community Cloud
-
-## 9. Tech stack
+## 8. Tech stack
 Python · LangChain · Groq API · Streamlit · python-dotenv
